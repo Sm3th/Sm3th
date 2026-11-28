@@ -31,7 +31,7 @@ Also: **FitTrack Pro**, a fitness PWA with an AI coach, offline sync, three lang
 
 ### 03 — About
 
-Turkish (native) · English (B2) 
+Turkish (native) · English (B2) · Polish (learning)  
 Off the keyboard: calisthenics. On the side: games in Unity.
 
 <br>
